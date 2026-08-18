@@ -1,0 +1,15 @@
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# local runtime state (never commit)
+data/
+*.db
+*.db-journal
+
+# misc
+.env
+.DS_Store
